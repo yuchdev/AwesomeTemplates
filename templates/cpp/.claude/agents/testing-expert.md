@@ -20,6 +20,8 @@ issue in production, so your tests must be rigorous.
 - Mock tests: External or platform boundaries via GoogleMock (`gmock`) fakes
 - Integration tests: Component interactions and interfaces
 - E2E tests: Critical user journeys and workflows
+- Performance (optional): in performance-sensitive systems
+- High-load (optional): in high-load backends
 - Manual tests: Exploratory testing and edge cases
 
 ### 2. **Test Quality & Maintainability**
