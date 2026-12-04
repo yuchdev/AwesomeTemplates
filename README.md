@@ -1,6 +1,6 @@
 # Awesome Templates
 
-The goal of the project is to create easily deployable sets of Claude Code agents, skills, hooks, loops obtained from the set of templates with easily substituted values.
+The goal of the project is to create easily deployable sets of Claude Code agents, skills, hooks, commands obtained from the set of templates with easily substituted values.
 
 The idea is as follows:
 
